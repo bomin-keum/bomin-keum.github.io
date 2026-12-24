@@ -31,11 +31,11 @@ Hi! I am a PhD student at the International CyberCrime Research Institute in Sim
 
 <div data-aos="fade-up" data-aos-delay="200" markdown="1">
 ### Under Review
-Valdebenito, S., Duindam, H., **Keum, B. M.**, Squires, C., Craciunas, O., Tripathi, K., & Sutherland, A.(forthcoming). Cognitive and behavioural interventions for preventing terrorism and violent radicalisation: A systematic review and multi-Level meta-analysis. Campbell Systematic Reviews.***revised and resubmitted Dec2025*
+Valdebenito, S., Duindam, H., **Keum, B. M.**, Squires, C., Craciunas, O., Tripathi, K., & Sutherland, A.(forthcoming). Cognitive and behavioural interventions for preventing terrorism and violent radicalisation: A systematic review and multi-Level meta-analysis. Campbell Systematic Reviews.***revised and resubmitted*
 
-**Keum, B. M.** & Frank, R. (forthcoming). End justifies nothing? Nihilism on StormFront.org versus Incels.is. In *Digital Codes for Danger.* CRC Press. ***accepted Apr2026*
+**Keum, B. M.** & Frank, R. (forthcoming). End justifies nothing? Nihilism on StormFront.org versus Incels.is. In *Digital Codes for Danger.* CRC Press. ***in press*
 
-**Keum, B. M.** & Frank, R. (forthcoming). Leaving, but not gone. r/IncelExit and the missing "after". In *Digital Codes for Danger*. CRC Press. ***accepted Apr2026*
+**Keum, B. M.** & Frank, R. (forthcoming). Leaving, but not gone. r/IncelExit and the missing "after". In *Digital Codes for Danger*. CRC Press. ***in press*
 </div>
 
 <br>
@@ -48,7 +48,9 @@ Guest Lecturer (1hr), <b>University of Sussex</b>, Sussex, 2026 ***for Dr. Suraj
 <br>Guest Lecturer (40min), <b>University of Waterloo</b>, Waterloo, 2026 ***for Dr. Karmvir Padda’s 4th year undergraduate course SOC422: Violent Extremism and Terrorism*
 
 ### Conference
-Behavioural and Social Sciences in Security Conference (BASS26), Cardiff, 2026
+Society for Terrorism Research Conference (STR26), Sydney, 2026
+<br>VOX-Pol Next Gen Conference, Prague, 2026
+<br>Behavioural and Social Sciences in Security Conference (BASS26), Cardiff, 2026
 <br>CONDUITS Modulations Conference, Burnaby, 2026
 <br>Canadian Network of Security and Extremism Studies (CANSES), Burnaby, 2026
 <br>VOX-Pol Next Gen Conference, Prague, 2025
