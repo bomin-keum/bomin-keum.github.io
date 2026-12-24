@@ -65,7 +65,7 @@ Behavioural and Social Sciences in Security Conference (BASS26), Cardiff, 2026
 
 <div style="margin-top: 20px;">
   <iframe 
-    src="https://bomin-keum.github.io/Bomin_Keum_CV.pdf#toolbar=0&navpanes=0&scrollbar=0&pagemode=none&view=FitH" 
+    src="https://bomin-keum.github.io/Keum_CV.pdf#toolbar=0&navpanes=0&scrollbar=0&pagemode=none&view=FitH" 
     width="100%" 
     height="1000px" 
     style="border: none;">
