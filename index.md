@@ -25,17 +25,21 @@ Hi! I am a PhD student at the International CyberCrime Research Institute in Sim
 **Keum, B. M.** & Frank, R. (2025). What do Incels.is users post before going silent? *[VOX-Pol](https://voxpol.eu/what-do-incels-is-users-post-before-going-silent/)*
 
 **Keum, B. M.** (2025). Incel paradox: Hating others, while hating themselves? *[VOX-Pol](https://voxpol.eu/incel-paradox-hating-others-while-hating-themselves/)*
+
 </div>
 
 <br>
 
 <div data-aos="fade-up" data-aos-delay="200" markdown="1">
 ### Under Review
-Valdebenito, S., Duindam, H., **Keum, B. M.**, Squires, C., Craciunas, O., Tripathi, K., & Sutherland, A.(forthcoming). Cognitive and behavioural interventions for preventing terrorism and violent radicalisation: A systematic review and multi-Level meta-analysis. Campbell Systematic Reviews.***revised and resubmitted*
+Valdebenito, S., Duindam, H., **Keum, B. M.**, Squires, C., Craciunas, O., Tripathi, K., & Sutherland, A.(forthcoming). Cognitive and behavioural interventions for preventing terrorism and violent radicalisation: A systematic review and multi-Level meta-analysis. Campbell Systematic Reviews.
 
-**Keum, B. M.** & Frank, R. (forthcoming). End justifies nothing? Nihilism on StormFront.org versus Incels.is. In *Digital Codes for Danger.* CRC Press. ***in press*
+**Keum, B. M.**, & Kim, D. Gendered pathways to nonviolence: A scoping review of protective factors. The Canadian Network for Research on Security, Extremism, and Society. 
 
-**Keum, B. M.** & Frank, R. (forthcoming). Leaving, but not gone. r/IncelExit and the missing "after". In *Digital Codes for Danger*. CRC Press. ***in press*
+**Keum, B. M.** & Padda, K. Situated ethics and all the mess: Rapport and care, from and for BIPOC early career researchers. In B. Perry & B. Galloway (Ed.), Emerging Perspectives on Youth (De)radicalization.
+
+**Keum, B. M.** Leaving, to where? The “proactive self” in Incel disengagement. In B. Perry & B. Galloway (Ed.), Emerging Perspectives on Youth (De)radicalization.
+
 </div>
 
 <br>
