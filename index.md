@@ -25,7 +25,7 @@ Below's a short overview of my work. As we're (unfortunately) forced to admit, P
 {: #research}
 
 ### Published
-**Keum, B. M.** (2026). [Paths not taken: Early history of Incel communities, 1997–2014](https://doi.org/10.1080/24701475.2026.2663680). *Internet Histories, 10*(3), 186–204. *Selected for "Early Career Researcher Best Paper Award"*
+**Keum, B. M.** (2026). [Paths not taken: Early history of Incel communities, 1997–2014](https://doi.org/10.1080/24701475.2026.2663680). *Internet Histories, 10*(3), 186–204. ***selected for "Early Career Researcher Best Paper Award"*
 
 **Keum, B. M.**, & Frank, R. (2026). [How Incel research looks to a former Incel](https://doi.org/10.1080/17539153.2026.2629061). *Critical Studies on Terrorism, 19*(2), 525–543.
 
