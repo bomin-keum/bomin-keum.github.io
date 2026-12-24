@@ -6,7 +6,16 @@ layout: default
 # About
 {: #about}
   
-Hi! I am a PhD student at the International CyberCrime Research Institute in Simon Fraser University. My previous work focused on understanding online radicalization processes. Now, I focus on evaluating what works in preventing and countering violent extremism (P/CVE). I do so by engaging in computational methods for distinguishing “Violent” and “Non-Violent” user patterns, conducting a Campbell Systematic Review of radicalization prevention programs, and  interviewing formers to identify intervention target points to support those struggling to navigate exit.
+Hi! I'm a PhD student at the International CyberCrime Research Institute at Simon Fraser University. I used to focus on how people radicalize online. Now, I focus on what works in preventing and countering violent extremism (P/CVE).
+
+Right now, I do so by:
+
+- using computational methods to distinguish "violent" from "non-violent" user patterns
+- conducting a Campbell Systematic Review of radicalization prevention programs
+- interviewing formers to identify where interventions can support those struggling to exit
+
+Below's a short overview of my work. As we're all (unfortunately) forced to admit, P/CVE is much more complicated. [Email me](mailto:bkeum@sfu.ca), and we'll discuss the rest!
+
 </div>
 
 <br>
@@ -16,15 +25,15 @@ Hi! I am a PhD student at the International CyberCrime Research Institute in Sim
 {: #research}
 
 ### Published
-**Keum, B. M.** (2026). Paths not taken: Early history of Incel communities, 1997-2014. *Internet Histories: Digital Technology, Culture, and Society*. [https://doi.org/10.1080/24701475.2026.2663680](https://doi.org/10.1080/24701475.2026.2663680) **selected for "Early Career Researcher Best Paper Award"*
+**Keum, B. M.** (2026). [Paths not taken: Early history of Incel communities, 1997–2014](https://doi.org/10.1080/24701475.2026.2663680). *Internet Histories, 10*(3), 186–204. *Selected for "Early Career Researcher Best Paper Award"*
 
-**Keum, B. M.** & Frank, R. (2026). How Incel research looks to a former Incel. *Critical Studies on Terrorism*. [https://doi.org/10.1080/17539153.2026.2629061](https://doi.org/10.1080/17539153.2026.2629061)
+**Keum, B. M.**, & Frank, R. (2026). [How Incel research looks to a former Incel](https://doi.org/10.1080/17539153.2026.2629061). *Critical Studies on Terrorism, 19*(2), 525–543.
 
-**Keum, B. M.** (2026). Incels' "paths not taken" --and why they matter now. *[VOX-Pol](https://voxpol.eu/incels-paths-not-taken-and-why-they-matter-now/)*
+**Keum, B. M.** (2026, May 6). [Incels' "paths not taken"—and why they matter now](https://voxpol.eu/incels-paths-not-taken-and-why-they-matter-now/). *VOX-Pol*.
 
-**Keum, B. M.** & Frank, R. (2025). What do Incels.is users post before going silent? *[VOX-Pol](https://voxpol.eu/what-do-incels-is-users-post-before-going-silent/)*
+**Keum, B. M.**, & Frank, R. (2025, May 21). [What do Incels.is users post before going silent?](https://voxpol.eu/what-do-incels-is-users-post-before-going-silent/) *VOX-Pol*.
 
-**Keum, B. M.** (2025). Incel paradox: Hating others, while hating themselves? *[VOX-Pol](https://voxpol.eu/incel-paradox-hating-others-while-hating-themselves/)*
+**Keum, B. M.** (2025, January 29). [Incel paradox: Hating others, while hating themselves?](https://voxpol.eu/incel-paradox-hating-others-while-hating-themselves/) *VOX-Pol*.
 
 </div>
 
