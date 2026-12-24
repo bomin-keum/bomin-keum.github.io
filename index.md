@@ -14,7 +14,7 @@ Right now, I do so by:
 - conducting a Campbell Systematic Review of radicalization prevention programs
 - interviewing formers to identify where interventions can support those struggling to exit
 
-Below's a short overview of my work. As we're all (unfortunately) forced to admit, P/CVE is much more complicated. [Email me](mailto:bkeum@sfu.ca), and we'll discuss the rest!
+Below's a short overview of my work. As we're all (unfortunately) forced to admit, P/CVE is much more complicated! [Email me](mailto:bkeum@sfu.ca), and we'll discuss the rest!
 
 </div>
 
