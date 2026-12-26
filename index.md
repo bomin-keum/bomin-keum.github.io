@@ -6,15 +6,9 @@ layout: default
 # About
 {: #about}
   
-Hi! I'm a PhD student at the International CyberCrime Research Institute at Simon Fraser University. I used to focus on how people radicalize online. Now, I focus on what works in preventing and countering violent extremism (P/CVE).
+Hi! I'm a PhD student at the International CyberCrime Research Institute at Simon Fraser University. I used to focus on how people radicalize online. Now, I focus on what works in preventing and countering violent extremism (P/CVE). I do so by: using computational methods to distinguish "violent" from "non-violent" user patterns, conducting a Campbell Systematic Review of radicalization prevention programs, and interviewing formers to identify where interventions can support those struggling to exit
 
-Right now, I do so by:
-
-- using computational methods to distinguish "violent" from "non-violent" user patterns
-- conducting a Campbell Systematic Review of radicalization prevention programs
-- interviewing formers to identify where interventions can support those struggling to exit
-
-Below's a short overview of my work. As we're (unfortunately) forced to admit, P/CVE is much more complicated! [Email me](mailto:bkeum@sfu.ca), maybe we'll discuss the rest!
+Below's a short overview of my work. But, as we're (unfortunately) forced to admit, P/CVE is much more complicated! [Email me](mailto:bkeum@sfu.ca), maaaybe we'll discuss the rest.
 
 </div>
 
@@ -40,7 +34,7 @@ Below's a short overview of my work. As we're (unfortunately) forced to admit, P
 <br>
 
 <div data-aos="fade-up" data-aos-delay="200" markdown="1">
-### Under Review
+### Forthcoming
 Valdebenito, S., Duindam, H., **Keum, B. M.**, Squires, C., Craciunas, O., Tripathi, K., & Sutherland, A.(forthcoming). Cognitive and behavioural interventions for preventing terrorism and violent radicalisation: A systematic review and multi-Level meta-analysis. Campbell Systematic Reviews.
 
 **Keum, B. M.**, & Kim, D. Gendered pathways to nonviolence: A scoping review of protective factors. The Canadian Network for Research on Security, Extremism, and Society. 
