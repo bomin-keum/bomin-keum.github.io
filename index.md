@@ -6,9 +6,9 @@ layout: default
 # About
 {: #about}
   
-Hi! I'm a PhD student at the International CyberCrime Research Institute at Simon Fraser University. I used to focus on how people radicalize online. Now, I focus on what works in preventing and countering violent extremism (P/CVE). I do so by: using computational methods to distinguish "violent" from "non-violent" user patterns, conducting a Campbell Systematic Review of radicalization prevention programs, and interviewing formers to identify where interventions can support those struggling to exit
+Hi! I'm a PhD student at the International CyberCrime Research Institute at Simon Fraser University. I used to focus on how people radicalize online. Now, I focus on what works in preventing and countering violent extremism (P/CVE). I do so by: using computational methods to distinguish "violent" from "non-violent" user patterns, conducting a Campbell Systematic Review of radicalization prevention programs, and interviewing formers to identify where interventions can support those struggling to exit.
 
-Below's a short overview of my work. But, as we're (unfortunately) forced to admit, P/CVE is much more complicated! [Email me](mailto:bkeum@sfu.ca), maaaybe we'll discuss the rest.
+Below's a short overview of my work. But, as we should (unfortunately) admit, P/CVE is much more complex! [Email me](mailto:bkeum@sfu.ca), maaaybe we'll discuss the rest.
 
 </div>
 
